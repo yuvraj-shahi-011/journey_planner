@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Journey Planner</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #2563eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: #ffffff;
+            padding: 24px 28px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h2 {
+            margin: 0 0 16px;
+            text-align: center;
+            color: #1e3a8a;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #111827;
+        }
+        input, select {
+            width: 100%;
+            margin-top: 6px;
+            padding: 8px 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 14px;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        button {
+            margin-top: 18px;
+            width: 100%;
+            padding: 10px;
+            background-color: #2563eb;
+            color: #ffffff;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Journey Planner</h2>
+    <form method="post" action="/">
+        <label for="name">Enter your name:</label>
+        <input id="name" type="text" name="name" required>
+
+        <label for="destination">Select your destination:</label>
+        <select id="destination" name="destination" required>
+            <option value="">Select</option>
+            <option value="mountain">Mountain</option>
+            <option value="beach">Beach</option>
+        </select>
+
+        <label for="budget">Enter your budget/day (₹):</label>
+        <input id="budget" type="number" name="budget" min="1" required>
+
+        <label for="days">Enter number of days:</label>
+        <input id="days" type="number" name="days" min="1" required>
+
+        <button type="submit">Calculate</button>
+    </form>
+</div>
+</body>
+</html>

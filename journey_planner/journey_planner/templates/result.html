@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trip Summary</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #2563eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: #ffffff;
+            padding: 24px 28px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h2 {
+            margin: 0 0 16px;
+            color: #1e3a8a;
+        }
+        .info {
+            margin: 6px 0;
+            font-size: 15px;
+            color: #111827;
+        }
+        .info strong {
+            font-weight: 700;
+        }
+        .btn {
+            margin-top: 20px;
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Trip Summary</h2>
+    <div class="info">{{ msg }}</div>
+    <div class="info">{{ destination_msg }}</div>
+    <div class="info">Budget type: <strong>{{ budget_type }}</strong></div>
+    <div class="info">Budget per day: ₹{{ budget }}</div>
+    <div class="info">Days: {{ days }}</div>
+    <div class="info">Total cost: <strong>₹{{ total_cost }}</strong></div>
+    <a href="/" class="btn">Plan another trip</a>
+</div>
+</body>
+</html>
